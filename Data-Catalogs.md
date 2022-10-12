@@ -1,0 +1,3 @@
+- https://collections.eurodatacube.com/
+- https://opensciencedata.esa.int/
+- https://stacindex.org/catalogs
