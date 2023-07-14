@@ -1,3 +1,5 @@
+- https://catalog.eoxhub.fairicube.eu (dynamic, using fastAPI)
+- https://catalog.fairicube.eu (static)
 - https://collections.eurodatacube.com/
 - https://opensciencedata.esa.int/
 - https://stacindex.org/catalogs
