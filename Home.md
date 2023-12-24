@@ -18,7 +18,7 @@ Services support a direct listing, however not necessarily with the convenience 
 
 ### Catalog
 
-An easy way to browse datasets available is the catalog  [catalog](https://catalog.fairicube.eu/). Note that it is still under development and catching up with the datasets available.
+An easy way to browse datasets available is the [catalog](https://catalog.fairicube.eu/). Note that it is still under development and catching up with the datasets available.
 
 ## Limitations
 
