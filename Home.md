@@ -45,7 +45,7 @@ Coverages can be encoded in a variety of data formats. Text formats include XML,
 
 See [this tutorial](https://earthserver.eu/wcs/#cis) for more details on CIS and these [Fairicube encoding examples](https://github.com/FAIRiCUBE/data-requests/tree/main/encoding-examples).
 
-#### Coverage Access
+### Coverage Access
 
 The Web Coverage Service (WCS), in its current version 2.1, defines access in a user-selected encoding, spatio-temporal subsetting, scaling, reprojection, as well as processing (see next section). Such Web requests are expressed as http GET or POST requests as this example (using fairicube rasdaman) shows (whitespace only for an easier read, not part of the request):
 
@@ -117,6 +117,19 @@ return
 ```
 
 See [this tutorial](https://earthserver.eu/wcs/#wcps) for more details on WCPS.
+
+### User-Defined Functions (UDF)
+
+A [rasdaman UDF](https://doc.rasdaman.com/testing/04_ql-guide.html#user-defined-functions-udfs-re) 
+is external code stored on the rasdaman server machine, invokable from within WCPS or rasql queries.
+During query evaluation, the rasdaman server dynamically loads and invokes the external code, 
+passes the query parameters indicated, and receives back the result. 
+This way, the external code is seamlessly integrated in the query orchestration.
+
+For python, which is most relevant in the project, see the [detailed documentation](https://doc.rasdaman.com/testing/04_ql-guide.html#writing-python-udf-code) on python UDFs.
+
+
+ 
 
 ## Use Cases
 
