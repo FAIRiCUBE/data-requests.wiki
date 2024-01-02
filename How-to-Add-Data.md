@@ -26,6 +26,7 @@ Beta-version example with name CLC2006_CLC2000_V2018_20b2 means:
 
 In order to become visible to all, the new data set also needs to get its twin entry in the catalog (currently: one of  https://catalog.eoxhub.fairicube.eu and https://catalog.fairicube.eu). To this end, the catalog team needs to get contacted (best via mentioning them in the corresponding data upload issue). Note that the catalog typically will require additional descriptive metadata.
 
-[Here](encoding-examples/dominant_leaf_type-metadata.xml) is an example of a metadata record compliant with the OGC coverage standard.
+[Here](encoding-examples/dominant_leaf_type-metadata.xml) is an example of a metadata record compliant with the OGC coverage schema.
+[Some more examples](https://github.com/FAIRiCUBE/data-requests/tree/main/encoding-examples) are currently not maintained and partly outdated.
 
 From coverage side, a reference to the catalog can be added to the coverage metadata by using [this schema](https://github.com/FAIRiCUBE/data-requests/blob/main/CoverageSchemas/MD-LinkSchema.xsd).
