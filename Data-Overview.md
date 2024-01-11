@@ -1,5 +1,3 @@
-# Data Overview
-
 This page documents details and particularities about the data (as requested by the Use Cases). For accessing, primarily the catalog should be consulted, or the OGC services directly, such as via a GetCapabilities request for a first contact.
 
 ## ML Use Case
