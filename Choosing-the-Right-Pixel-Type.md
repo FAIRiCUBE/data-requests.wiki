@@ -100,4 +100,6 @@ Examples of `general_coverage` recipe in wcst_import to import a 2D coverage wit
 
 ## FC-Specific Metadata
 
-FC has requested further metadata which do not fit the OGC range type definition. These FC-specific metadata go into the metadata bag of the coverage. To this end, a separate schema has been developed with an FC schema location (tbd).
+FC has requested further metadata which do not fit the OGC range type definition. These FC-specific metadata go into the metadata bag of the coverage. To this end, a separate schema has been developed with an FC schema location (tbd - see [this issue](https://github.com/FAIRiCUBE/FAIRiCUBE-Hub-issue-tracker/issues/21).
+
+See the [project schema repository](https://schemas.fairicube.eu/) (still to be established) and a [concrete example](https://github.com/FAIRiCUBE/data-requests/blob/main/encoding-examples/dominant_leaf_type-metadata.xml).
