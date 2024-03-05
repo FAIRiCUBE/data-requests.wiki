@@ -1,5 +1,3 @@
-# Range Type
-
 Responding to requirements phrased in the project the range type in coverages has been extended in rasdaman. As this is a new feature it is documented here to ease understanding and use.
 
 Of particular interest are the components:
@@ -12,7 +10,7 @@ Of particular interest are the components:
 
 Importantly, datacubes (as data in general) fall into one of several different categories, as statistics teaches: *numerical*, *categorial* and  *ordinal* (not supported now),. SWE Common (upon which the coverage range type relies) supports that halfways, therefore an activity is planned to reflect these categories in a statistically correct way in the OGC/ISO coverage standards.
 
-## XML Range Type
+# XML Range Type
 
 In XML, the complete range type structure is as in the following example:
 
@@ -98,7 +96,7 @@ Examples of `general_coverage` recipe in wcst_import to import a 2D coverage wit
         }
 ```
 
-## FC-Specific Metadata
+# FC-Specific Metadata
 
 FC has requested further metadata which do not fit the OGC range type definition. These FC-specific metadata go into the metadata bag of the coverage. To this end, a separate schema has been developed with an FC schema location (tbd - see [this issue](https://github.com/FAIRiCUBE/FAIRiCUBE-Hub-issue-tracker/issues/21).
 
