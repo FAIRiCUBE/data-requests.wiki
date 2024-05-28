@@ -34,6 +34,8 @@ In XML, the complete range type structure is as in the following example:
 </gmlcov:rangeType>
 ```
 
+_Note: the structure presented above, while syntactically correct, is semantically incorrect. Please see the [description of rangeType](https://github.com/FAIRiCUBE/data-requests/blob/main/CoverageEncoding/rangeType.md) encoding for both Quantities and Categories_
+
 # Import: How to design the ingredients file
 
 - See official document of rasdaman enterprise [https://doc.rasdaman.org/05_geo-services-guide.html#slicer-section](https://doc.rasdaman.com/testing/05_geo-services-guide.html)
