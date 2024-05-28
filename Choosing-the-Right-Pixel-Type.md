@@ -8,6 +8,8 @@ Of particular interest are the components:
 - **nil values**, as pairs of reason (some text) and a value (taken from the data type definition, see above)
 - **unit of measure**: OGC has no guidance on this; earlier UCUM was used, but it appears inconvenient. In Fairicube QUDT seems preferred - more to come once agreed, stay tuned.
 
+_Note: several of the definitions listed above are incorrect. Please refer to the [OGC® SWE Common Data Model Encoding Standard](https://portal.ogc.org/files/?artifact_id=41157) for correct definitions_
+
 Importantly, datacubes (as data in general) fall into one of several different categories, as statistics teaches: *numerical*, *categorial* and  *ordinal* (not supported now),. SWE Common (upon which the coverage range type relies) supports that halfways, therefore an activity is planned to reflect these categories in a statistically correct way in the OGC/ISO coverage standards.
 
 # XML Range Type
