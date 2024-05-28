@@ -7,6 +7,7 @@ Of particular interest are the components:
 - **description**: a human-readable text explaining the meaning
 - **nil values**, as pairs of reason (some text) and a value (taken from the data type definition, see above)
 - **unit of measure**: OGC has no guidance on this; earlier UCUM was used, but it appears inconvenient. In Fairicube QUDT seems preferred - more to come once agreed, stay tuned.
+This has been clarified in [Correct provision of rangeType #8](https://github.com/FAIRiCUBE/data-requests-issue-archive/issues/8), SWE Common clearly specifies use of UCUM 
 
 _Note: several of the definitions listed above are incorrect. Please refer to the [OGC® SWE Common Data Model Encoding Standard](https://portal.ogc.org/files/?artifact_id=41157) for correct definitions_
 
