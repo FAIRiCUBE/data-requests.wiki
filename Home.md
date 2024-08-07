@@ -13,7 +13,7 @@ Contents:
 
 Services support a direct listing, however not necessarily with the convenience of the planned catalog:
 
-- rasdaman datacubes: [get list of datacubes](http://fairicube.rasdaman.com:8080/rasdaman/ows?&SERVICE=WCS&ACCEPTVERSIONS=2.0.1&REQUEST=GetCapabilities) (requires authentication) - beware: this is an OGC-compliant XML document, search for element "CoverageSummary" 
+- rasdaman datacubes: [get list of datacubes](https://fairicube.rasdaman.com/rasdaman/ows?&SERVICE=WCS&ACCEPTVERSIONS=2.0.1&REQUEST=GetCapabilities) - beware: this is an OGC-compliant XML document, search for element "CoverageSummary" 
 - EOX: (tbd)
 
 ### Catalog
